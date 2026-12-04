@@ -1,0 +1,14 @@
+N= 1048576 K=21: m_N(odd)=-1.0000  m_N(coprime to 6)=-1.0000  max_k |share6/share2 - 1| = 0.0000
+N=  786432 K=20: m_N(odd)=+0.3333  m_N(coprime to 6)=+0.3333  max_k |share6/share2 - 1| = 0.0751
+N=  655360 K=20: m_N(odd)=-0.6000  m_N(coprime to 6)=-0.6000  max_k |share6/share2 - 1| = 0.2003
+N= 1048574 K=20: m_N(odd)=+0.3333  m_N(coprime to 6)=+0.3334  max_k |share6/share2 - 1| = 0.1690
+N= 1048578 K=21: m_N(odd)=+0.3333  m_N(coprime to 6)=+0.3333  max_k |share6/share2 - 1| = 0.0845
+N= 1572870 K=21: m_N(odd)=-0.1111  m_N(coprime to 6)=-0.1112  max_k |share6/share2 - 1| = 0.0564
+N=  699050 K=20: m_N(odd)=-0.0018  m_N(coprime to 6)=+0.0369  max_k |share6/share2 - 1| = 0.2806
+N=  873814 K=20: m_N(odd)=+0.0023  m_N(coprime to 6)=+0.0333  max_k |share6/share2 - 1| = 0.0437
+N= 1572864 K=21: m_N(odd)=-0.3333  m_N(coprime to 6)=-0.3333  max_k |share6/share2 - 1| = 0.0751
+N= 1192732 K=21: m_N(odd)=-0.0017  m_N(coprime to 6)=+0.0058  max_k |share6/share2 - 1| = 0.0517
+N= 1508834 K=21: m_N(odd)=+0.0127  m_N(coprime to 6)=+0.0169  max_k |share6/share2 - 1| = 0.2098
+N= 1360972 K=21: m_N(odd)=+0.0046  m_N(coprime to 6)=+0.0123  max_k |share6/share2 - 1| = 0.0788
+N= 1555060 K=21: m_N(odd)=-0.0060  m_N(coprime to 6)=-0.0012  max_k |share6/share2 - 1| = 0.1006
+N= 1559792 K=21: m_N(odd)=+0.0182  m_N(coprime to 6)=+0.0198  max_k |share6/share2 - 1| = 0.1999

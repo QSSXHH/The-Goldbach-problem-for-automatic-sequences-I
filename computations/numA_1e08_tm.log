@@ -1,0 +1,79 @@
+numA.py X=100000000 sets=TMTM TMRS  (python 3.10.9)
+self check of the digit functions (brute force, 3300 points): 3300
+sieve and masks: 0.7s; odd primes < X: 5761454
+G and D* convolutions: 126.0s
+C(N), HL integral grid: 164.3s
+main terms: 197.0s
+--noRV: the weighted model MW is not computed
+Goldbach check: even N in [6, 100000000] with G(N)=0: []
+====================================================================================================
+set TMTM: Thue--Morse t(p) and t(N-p)
+  marginal a=0: 2845473 primes (0.49388); p=1 mod 3: 1377100/2880517 = 0.47807; p=2 mod 3: 1468372/2880936 = 0.50969
+  marginal a=1: 2915981 primes (0.50612); p=1 mod 3: 1503417/2880517 = 0.52193; p=2 mod 3: 1412564/2880936 = 0.49031
+  marginal b=0: 2845473 primes (0.49388); p=1 mod 3: 1377100/2880517 = 0.47807; p=2 mod 3: 1468372/2880936 = 0.50969
+  marginal b=1: 2915981 primes (0.50612); p=1 mod 3: 1503417/2880517 = 0.52193; p=2 mod 3: 1412564/2880936 = 0.49031
+  (c,c')=(0,0): zeros 146 {'struct-W': 76, 'struct': 12, 'small': 58} (max N by kind {'struct-W': 1724, 'struct': 67108864, 'small': 2648}); N with I*=0: 119; max non-struct zero 2648 (max E 3.646); unexplained 0; r>0 w/o admissible pair 31
+    bin [1000,10000): R1 1.0252(sd 0.517, agg 1.0061, disp 3.89)  R2 0.7391(sd 0.394, agg 0.7264, disp 5.86)  Rs 1.0161(sd 0.271, agg 0.9822, disp 0.61)  RM0 1.3278(sd 0.702, agg 1.2821, disp 6.69)  RM1 0.9708(sd 0.249, agg 0.9513, disp 0.64)
+    bin [10000,100000): R1 1.0101(sd 0.270, agg 1.0054, disp 7.07)  R2 0.8122(sd 0.230, agg 0.8140, disp 13.31)  Rs 0.9663(sd 0.086, agg 0.9700, disp 0.84)  RM0 1.2409(sd 0.343, agg 1.2271, disp 15.14)  RM1 0.9539(sd 0.088, agg 0.9603, disp 1.00)
+    bin [100000,1000000): R1 1.0029(sd 0.153, agg 1.0002, disp 15.48)  R2 0.8940(sd 0.142, agg 0.8926, disp 29.64)  Rs 0.9921(sd 0.034, agg 0.9919, disp 0.89)  RM0 1.1871(sd 0.185, agg 1.1796, disp 47.80)  RM1 0.9884(sd 0.035, agg 0.9889, disp 1.01)
+    bin [1000000,10000000): R1 1.0020(sd 0.102, agg 1.0007, disp 58.46)  R2 0.9351(sd 0.098, agg 0.9382, disp 92.58)  Rs 0.9936(sd 0.013, agg 0.9935, disp 1.29)  RM0 1.1548(sd 0.119, agg 1.1504, disp 224.59)  RM1 0.9924(sd 0.014, agg 0.9926, disp 1.50)
+    bin [10000000,100000001): R1 1.0016(sd 0.056, agg 1.0010, disp 118.99)  R2 0.9596(sd 0.055, agg 0.9616, disp 211.02)  Rs 0.9992(sd 0.005, agg 0.9995, disp 1.04)  RM0 1.1317(sd 0.064, agg 1.1289, disp 978.81)  RM1 0.9988(sd 0.005, agg 0.9991, disp 1.18)
+    last bin by N mod 3: R1 0.9996 1.0688 0.9365  R2 0.9576 1.0248 0.8965  Rs 0.9992 0.9994 0.9991  RM0 1.1294 1.2081 1.0576  RM1 0.9988 0.9994 0.9982  RV - - -
+  (c,c')=(0,1): zeros 24 {'struct-W': 9, 'struct': 12, 'small': 3} (max N by kind {'struct-W': 302, 'struct': 33554432, 'small': 278}); N with I*=0: 31; max non-struct zero 278 (max E 1.667); unexplained 0; r>0 w/o admissible pair 10
+    bin [1000,10000): R1 0.9843(sd 0.160, agg 1.0037, disp 1.74)  R2 0.9566(sd 0.119, agg 0.9755, disp 1.01)  Rs 1.0000(sd 0.107, agg 0.9951, disp 0.66)  RM0 1.2637(sd 0.228, agg 1.2795, disp 8.05)  RM1 0.9570(sd 0.112, agg 0.9572, disp 0.97)
+    bin [10000,100000): R1 0.9950(sd 0.070, agg 1.0014, disp 2.00)  R2 0.9834(sd 0.052, agg 0.9908, disp 1.12)  Rs 0.9971(sd 0.045, agg 0.9975, disp 0.76)  RM0 1.2200(sd 0.095, agg 1.2225, disp 24.90)  RM1 0.9843(sd 0.051, agg 0.9862, disp 1.10)
+    bin [100000,1000000): R1 0.9980(sd 0.030, agg 1.0000, disp 2.38)  R2 0.9947(sd 0.021, agg 0.9971, disp 1.15)  Rs 0.9997(sd 0.018, agg 0.9996, disp 0.85)  RM0 1.1809(sd 0.039, agg 1.1794, disp 102.64)  RM1 0.9959(sd 0.021, agg 0.9963, disp 1.15)
+    bin [1000000,10000000): R1 0.9990(sd 0.014, agg 1.0002, disp 3.72)  R2 0.9978(sd 0.008, agg 0.9989, disp 1.25)  Rs 0.9998(sd 0.007, agg 0.9998, disp 0.91)  RM0 1.1513(sd 0.018, agg 1.1498, disp 510.18)  RM1 0.9986(sd 0.008, agg 0.9988, disp 1.23)
+    bin [10000000,100000001): R1 0.9995(sd 0.005, agg 1.0000, disp 2.92)  R2 0.9990(sd 0.003, agg 0.9996, disp 1.46)  Rs 1.0000(sd 0.003, agg 1.0000, disp 0.93)  RM0 1.1292(sd 0.007, agg 1.1277, disp 2619.43)  RM1 0.9995(sd 0.003, agg 0.9996, disp 1.26)
+    last bin by N mod 3: R1 1.0014 0.9994 0.9977  R2 1.0010 0.9981 0.9980  Rs 1.0000 1.0000 1.0000  RM0 1.1313 1.1296 1.1267  RM1 0.9995 1.0000 0.9991  RV - - -
+  (c,c')=(1,0): zeros 24 {'struct-W': 9, 'struct': 12, 'small': 3} (max N by kind {'struct-W': 302, 'struct': 33554432, 'small': 278}); N with I*=0: 31; max non-struct zero 278 (max E 1.667); unexplained 0; r>0 w/o admissible pair 10
+    bin [1000,10000): R1 0.9843(sd 0.160, agg 1.0037, disp 1.74)  R2 0.9566(sd 0.119, agg 0.9755, disp 1.01)  Rs 1.0000(sd 0.107, agg 0.9951, disp 0.66)  RM0 1.2637(sd 0.228, agg 1.2795, disp 8.05)  RM1 0.9570(sd 0.112, agg 0.9572, disp 0.97)
+    bin [10000,100000): R1 0.9950(sd 0.070, agg 1.0014, disp 2.00)  R2 0.9834(sd 0.052, agg 0.9908, disp 1.12)  Rs 0.9971(sd 0.045, agg 0.9975, disp 0.76)  RM0 1.2200(sd 0.095, agg 1.2225, disp 24.90)  RM1 0.9843(sd 0.051, agg 0.9862, disp 1.10)
+    bin [100000,1000000): R1 0.9980(sd 0.030, agg 1.0000, disp 2.38)  R2 0.9947(sd 0.021, agg 0.9971, disp 1.15)  Rs 0.9997(sd 0.018, agg 0.9996, disp 0.85)  RM0 1.1809(sd 0.039, agg 1.1794, disp 102.64)  RM1 0.9959(sd 0.021, agg 0.9963, disp 1.15)
+    bin [1000000,10000000): R1 0.9990(sd 0.014, agg 1.0002, disp 3.72)  R2 0.9978(sd 0.008, agg 0.9989, disp 1.25)  Rs 0.9998(sd 0.007, agg 0.9998, disp 0.91)  RM0 1.1513(sd 0.018, agg 1.1498, disp 510.18)  RM1 0.9986(sd 0.008, agg 0.9988, disp 1.23)
+    bin [10000000,100000001): R1 0.9995(sd 0.005, agg 1.0000, disp 2.92)  R2 0.9990(sd 0.003, agg 0.9996, disp 1.46)  Rs 1.0000(sd 0.003, agg 1.0000, disp 0.93)  RM0 1.1292(sd 0.007, agg 1.1277, disp 2619.43)  RM1 0.9995(sd 0.003, agg 0.9996, disp 1.26)
+    last bin by N mod 3: R1 1.0014 0.9994 0.9977  R2 1.0010 0.9981 0.9980  Rs 1.0000 1.0000 1.0000  RM0 1.1313 1.1296 1.1267  RM1 0.9995 1.0000 0.9991  RV - - -
+  (c,c')=(1,1): zeros 35 {'struct': 14, 'struct-W': 14, 'small': 7} (max N by kind {'struct': 67108864, 'struct-W': 544, 'small': 640}); N with I*=0: 29; max non-struct zero 640 (max E 2.0); unexplained 0; r>0 w/o admissible pair 1
+    bin [1000,10000): R1 1.0107(sd 0.360, agg 0.9920, disp 4.44)  R2 1.3443(sd 0.421, agg 1.3231, disp 7.31)  Rs 1.0112(sd 0.139, agg 1.0176, disp 0.61)  RM0 1.2860(sd 0.441, agg 1.2649, disp 7.78)  RM1 0.9686(sd 0.149, agg 0.9720, disp 0.82)
+    bin [10000,100000): R1 1.0013(sd 0.213, agg 0.9942, disp 7.59)  R2 1.2206(sd 0.240, agg 1.2045, disp 15.29)  Rs 1.0279(sd 0.065, agg 1.0257, disp 0.85)  RM0 1.2256(sd 0.254, agg 1.2140, disp 17.85)  RM1 1.0147(sd 0.069, agg 1.0129, disp 0.82)
+    bin [100000,1000000): R1 1.0013(sd 0.136, agg 0.9999, disp 16.45)  R2 1.1166(sd 0.144, agg 1.1131, disp 31.50)  Rs 1.0075(sd 0.029, agg 1.0074, disp 0.90)  RM0 1.1844(sd 0.159, agg 1.1794, disp 57.42)  RM1 1.0036(sd 0.031, agg 1.0038, disp 0.96)
+    bin [1000000,10000000): R1 1.0001(sd 0.095, agg 0.9990, disp 61.05)  R2 1.0693(sd 0.099, agg 1.0640, disp 96.25)  Rs 1.0057(sd 0.012, agg 1.0061, disp 1.31)  RM0 1.1524(sd 0.109, agg 1.1485, disp 249.86)  RM1 1.0046(sd 0.013, agg 1.0051, disp 1.28)
+    bin [10000000,100000001): R1 0.9995(sd 0.052, agg 0.9991, disp 118.69)  R2 1.0424(sd 0.055, agg 1.0393, disp 215.71)  Rs 1.0007(sd 0.005, agg 1.0004, disp 1.05)  RM0 1.1292(sd 0.059, agg 1.1267, disp 1038.94)  RM1 1.0003(sd 0.005, agg 1.0000, disp 1.14)
+    last bin by N mod 3: R1 0.9977 0.9380 1.0628  R2 1.0405 0.9791 1.1076  Rs 1.0007 1.0006 1.0008  RM0 1.1272 1.0602 1.2003  RM1 1.0003 1.0006 0.9999  RV - - -
+set TMTM done in 1176.1s
+====================================================================================================
+set TMRS: Thue--Morse t(p) and Rudin--Shapiro r(N-p)
+  marginal a=0: 2845473 primes (0.49388); p=1 mod 3: 1377100/2880517 = 0.47807; p=2 mod 3: 1468372/2880936 = 0.50969
+  marginal a=1: 2915981 primes (0.50612); p=1 mod 3: 1503417/2880517 = 0.52193; p=2 mod 3: 1412564/2880936 = 0.49031
+  marginal b=0: 2880633 primes (0.49998); p=1 mod 3: 1440271/2880517 = 0.50000; p=2 mod 3: 1440362/2880936 = 0.49996
+  marginal b=1: 2880821 primes (0.50002); p=1 mod 3: 1440246/2880517 = 0.50000; p=2 mod 3: 1440574/2880936 = 0.50004
+  (c,c')=(0,0): zeros 33 {'struct-W': 19, 'small': 14} (max N by kind {'struct-W': 362, 'small': 668}); N with I*=0: 35; max non-struct zero 668 (max E 2.348); unexplained 0; r>0 w/o admissible pair 16
+    bin [1000,10000): R1 1.0015(sd 0.281, agg 1.0038, disp 2.98)  R2 0.8591(sd 0.238, agg 0.8703, disp 3.71)  Rs 1.0118(sd 0.138, agg 0.9975, disp 0.60)  RM0 1.2911(sd 0.394, agg 1.2795, disp 7.63)  RM1 0.9680(sd 0.137, agg 0.9625, disp 0.73)
+    bin [10000,100000): R1 1.0017(sd 0.144, agg 1.0030, disp 4.44)  R2 0.8906(sd 0.131, agg 0.8966, disp 8.29)  Rs 0.9750(sd 0.055, agg 0.9768, disp 0.89)  RM0 1.2294(sd 0.190, agg 1.2244, disp 19.36)  RM1 0.9625(sd 0.059, agg 0.9664, disp 1.21)
+    bin [100000,1000000): R1 1.0003(sd 0.076, agg 1.0001, disp 8.39)  R2 0.9436(sd 0.073, agg 0.9451, disp 15.63)  Rs 0.9954(sd 0.023, agg 0.9950, disp 0.88)  RM0 1.1838(sd 0.095, agg 1.1795, disp 72.84)  RM1 0.9916(sd 0.025, agg 0.9919, disp 1.12)
+    bin [1000000,10000000): R1 1.0005(sd 0.051, agg 1.0005, disp 29.99)  R2 0.9671(sd 0.049, agg 0.9695, disp 46.25)  Rs 0.9957(sd 0.009, agg 0.9960, disp 1.17)  RM0 1.1530(sd 0.060, agg 1.1501, disp 361.04)  RM1 0.9946(sd 0.010, agg 0.9950, disp 1.52)
+    bin [10000000,100000001): R1 1.0004(sd 0.028, agg 1.0005, disp 60.26)  R2 0.9792(sd 0.027, agg 0.9806, disp 106.84)  Rs 0.9997(sd 0.003, agg 1.0000, disp 0.93)  RM0 1.1303(sd 0.032, agg 1.1283, disp 1785.09)  RM1 0.9992(sd 0.004, agg 0.9996, disp 1.16)
+    last bin by N mod 3: R1 1.0004 1.0332 0.9676  R2 0.9792 1.0113 0.9471  Rs 0.9997 0.9997 0.9997  RM0 1.1302 1.1678 1.0927  RM1 0.9992 0.9996 0.9989  RV - - -
+  (c,c')=(0,1): zeros 16 {'struct': 1, 'struct-W': 8, 'small': 7} (max N by kind {'struct': 10, 'struct-W': 170, 'small': 524}); N with I*=0: 28; max non-struct zero 524 (max E 2.316); unexplained 0; r>0 w/o admissible pair 19
+    bin [1000,10000): R1 1.0001(sd 0.252, agg 1.0051, disp 2.10)  R2 0.8213(sd 0.212, agg 0.8321, disp 3.66)  Rs 0.9927(sd 0.139, agg 0.9812, disp 0.60)  RM0 1.2882(sd 0.357, agg 1.2811, disp 6.14)  RM1 0.9492(sd 0.134, agg 0.9464, disp 0.76)
+    bin [10000,100000): R1 1.0019(sd 0.131, agg 1.0033, disp 3.85)  R2 0.9016(sd 0.118, agg 0.9081, disp 6.81)  Rs 0.9916(sd 0.055, agg 0.9930, disp 0.71)  RM0 1.2294(sd 0.172, agg 1.2247, disp 18.73)  RM1 0.9789(sd 0.059, agg 0.9824, disp 0.93)
+    bin [100000,1000000): R1 1.0002(sd 0.078, agg 1.0000, disp 8.52)  R2 0.9442(sd 0.074, agg 0.9446, disp 15.78)  Rs 0.9968(sd 0.023, agg 0.9968, disp 0.84)  RM0 1.1838(sd 0.097, agg 1.1795, disp 72.69)  RM1 0.9930(sd 0.025, agg 0.9937, disp 1.04)
+    bin [1000000,10000000): R1 1.0005(sd 0.051, agg 1.0005, disp 30.98)  R2 0.9655(sd 0.050, agg 0.9677, disp 49.08)  Rs 0.9979(sd 0.009, agg 0.9976, disp 1.00)  RM0 1.1530(sd 0.061, agg 1.1501, disp 361.07)  RM1 0.9968(sd 0.010, agg 0.9966, disp 1.29)
+    bin [10000000,100000001): R1 1.0007(sd 0.028, agg 1.0005, disp 60.38)  R2 0.9794(sd 0.027, agg 0.9805, disp 107.32)  Rs 0.9996(sd 0.003, agg 0.9996, disp 0.98)  RM0 1.1306(sd 0.032, agg 1.1283, disp 1784.27)  RM1 0.9991(sd 0.004, agg 0.9992, disp 1.26)
+    last bin by N mod 3: R1 1.0007 1.0335 0.9678  R2 0.9794 1.0115 0.9473  Rs 0.9995 0.9997 0.9994  RM0 1.1305 1.1682 1.0930  RM1 0.9991 0.9997 0.9985  RV - - -
+  (c,c')=(1,0): zeros 7 {'struct-W': 6, 'small': 1} (max N by kind {'struct-W': 106, 'small': 32}); N with I*=0: 10; max non-struct zero 32 (max E 2.0); unexplained 0; r>0 w/o admissible pair 4
+    bin [1000,10000): R1 0.9965(sd 0.180, agg 0.9948, disp 1.83)  R2 1.1822(sd 0.213, agg 1.1720, disp 3.90)  Rs 1.0158(sd 0.101, agg 1.0161, disp 0.57)  RM0 1.2734(sd 0.220, agg 1.2685, disp 6.61)  RM1 0.9729(sd 0.115, agg 0.9736, disp 0.84)
+    bin [10000,100000): R1 0.9972(sd 0.106, agg 0.9968, disp 3.41)  R2 1.0958(sd 0.119, agg 1.0903, disp 6.83)  Rs 1.0050(sd 0.048, agg 1.0041, disp 0.69)  RM0 1.2216(sd 0.125, agg 1.2170, disp 20.07)  RM1 0.9921(sd 0.053, agg 0.9922, disp 0.86)
+    bin [100000,1000000): R1 0.9999(sd 0.070, agg 0.9999, disp 8.05)  R2 1.0558(sd 0.075, agg 1.0554, disp 15.92)  Rs 1.0030(sd 0.021, agg 1.0027, disp 0.83)  RM0 1.1829(sd 0.082, agg 1.1794, disp 80.88)  RM1 0.9992(sd 0.023, agg 0.9993, disp 1.02)
+    bin [1000000,10000000): R1 0.9996(sd 0.048, agg 0.9996, disp 29.90)  R2 1.0346(sd 0.050, agg 1.0324, disp 49.34)  Rs 1.0018(sd 0.008, agg 1.0023, disp 0.99)  RM0 1.1519(sd 0.055, agg 1.1492, disp 383.31)  RM1 1.0007(sd 0.009, agg 1.0013, disp 1.11)
+    bin [10000000,100000001): R1 0.9994(sd 0.026, agg 0.9995, disp 58.81)  R2 1.0206(sd 0.027, agg 1.0195, disp 107.38)  Rs 1.0004(sd 0.003, agg 1.0004, disp 0.98)  RM0 1.1290(sd 0.030, agg 1.1272, disp 1843.90)  RM1 1.0000(sd 0.004, agg 1.0000, disp 1.15)
+    last bin by N mod 3: R1 0.9994 0.9679 1.0308  R2 1.0206 0.9885 1.0527  Rs 1.0004 1.0003 1.0006  RM0 1.1291 1.0940 1.1641  RM1 1.0000 1.0003 0.9997  RV - - -
+  (c,c')=(1,1): zeros 6 {'struct': 2, 'small': 1, 'struct-W': 3} (max N by kind {'struct': 8, 'small': 12, 'struct-W': 46}); N with I*=0: 12; max non-struct zero 12 (max E 1.0); unexplained 0; r>0 w/o admissible pair 7
+    bin [1000,10000): R1 1.0020(sd 0.217, agg 0.9987, disp 2.53)  R2 1.1368(sd 0.253, agg 1.1246, disp 3.78)  Rs 0.9902(sd 0.103, agg 0.9993, disp 0.57)  RM0 1.2790(sd 0.261, agg 1.2734, disp 7.10)  RM1 0.9481(sd 0.113, agg 0.9572, disp 0.88)
+    bin [10000,100000): R1 0.9997(sd 0.119, agg 0.9981, disp 4.01)  R2 1.1121(sd 0.134, agg 1.1050, disp 8.48)  Rs 1.0228(sd 0.049, agg 1.0215, disp 0.90)  RM0 1.2246(sd 0.141, agg 1.2186, disp 21.11)  RM1 1.0097(sd 0.054, agg 1.0093, disp 0.91)
+    bin [100000,1000000): R1 0.9996(sd 0.068, agg 1.0000, disp 7.79)  R2 1.0564(sd 0.073, agg 1.0549, disp 15.62)  Rs 1.0045(sd 0.021, agg 1.0046, disp 0.88)  RM0 1.1826(sd 0.079, agg 1.1794, disp 80.29)  RM1 1.0006(sd 0.024, agg 1.0012, disp 1.02)
+    bin [1000000,10000000): R1 0.9995(sd 0.047, agg 0.9996, disp 28.65)  R2 1.0328(sd 0.049, agg 1.0305, disp 46.07)  Rs 1.0039(sd 0.009, agg 1.0038, disp 1.16)  RM0 1.1518(sd 0.054, agg 1.1491, disp 380.56)  RM1 1.0028(sd 0.009, agg 1.0028, disp 1.20)
+    bin [10000000,100000001): R1 0.9996(sd 0.026, agg 0.9995, disp 58.74)  R2 1.0208(sd 0.027, agg 1.0193, disp 106.82)  Rs 1.0003(sd 0.003, agg 1.0000, disp 0.93)  RM0 1.1293(sd 0.030, agg 1.1272, disp 1842.83)  RM1 0.9998(sd 0.004, agg 0.9996, disp 1.15)
+    last bin by N mod 3: R1 0.9996 0.9682 1.0311  R2 1.0208 0.9887 1.0529  Rs 1.0003 1.0003 1.0002  RM0 1.1294 1.0943 1.1644  RM1 0.9998 1.0003 0.9994  RV - - -
+set TMRS done in 931.6s
+total time 2306.8s

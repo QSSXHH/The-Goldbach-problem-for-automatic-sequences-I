@@ -1,0 +1,8 @@
+set MD2 class (c,c')=(1,1): all even N in [6, 10000000] with r(N)=0
+N  I2(N)  I*(N)  G(N)  E=G*delta*  kind  pattern  [L_top]
+28 6 0 4 0.000 struct-W base 7 40 Ltop=0
+30 6 2 6 2.000 small base 7 42 Ltop=0
+98 25 2 6 1.500 small base 7 200 Ltop=0
+152 14 2 8 1.600 small base 7 305 Ltop=0
+174 17 2 22 1.692 small base 7 336 Ltop=0
+1088 78 4 36 1.846 small base 7 3113 Ltop=0

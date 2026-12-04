@@ -1,0 +1,177 @@
+{
+ "tag": "1e08",
+ "a0": 2,
+ "zeros": 6,
+ "kinds": {
+  "struct-W": {
+   "n": 1,
+   "minN": 28,
+   "maxN": 28,
+   "maxE": 0.0,
+   "n_ge_1000": 0
+  },
+  "small": {
+   "n": 5,
+   "minN": 30,
+   "maxN": 1088,
+   "maxE": 2.0,
+   "n_ge_1000": 1
+  }
+ },
+ "istar": {
+  "small": {
+   "3": 1
+  }
+ },
+ "shape": {
+  "total": 554117,
+  "zeros_I2": 0
+ },
+ "not_shape_I2": [],
+ "predicted": [
+  {
+   "K": 2,
+   "N": 16,
+   "b7": "22",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 2,
+   "N": 12,
+   "b7": "15",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 3,
+   "N": 100,
+   "b7": "202",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 3,
+   "N": 96,
+   "b7": "165",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 4,
+   "N": 688,
+   "b7": "2002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 4,
+   "N": 684,
+   "b7": "1665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 5,
+   "N": 4804,
+   "b7": "20002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 5,
+   "N": 4800,
+   "b7": "16665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 6,
+   "N": 33616,
+   "b7": "200002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 6,
+   "N": 33612,
+   "b7": "166665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 7,
+   "N": 235300,
+   "b7": "2000002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 7,
+   "N": 235296,
+   "b7": "1666665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 8,
+   "N": 1647088,
+   "b7": "20000002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 8,
+   "N": 1647084,
+   "b7": "16666665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 9,
+   "N": 11529604,
+   "b7": "200000002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 9,
+   "N": 11529600,
+   "b7": "166666665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 10,
+   "N": 80707216,
+   "b7": "2000000002",
+   "zero": false,
+   "kind": null,
+   "G": null
+  },
+  {
+   "K": 10,
+   "N": 80707212,
+   "b7": "1666666665",
+   "zero": false,
+   "kind": null,
+   "G": null
+  }
+ ]
+}

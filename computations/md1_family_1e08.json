@@ -1,0 +1,10 @@
+{
+ "tag": "1e08",
+ "X": 100000000,
+ "family_ge_1000": 2016,
+ "struct_ge_1000": 2016,
+ "family_not_zero": [],
+ "zero_not_family": [],
+ "below_1000_equal": true,
+ "all_equal": true
+}

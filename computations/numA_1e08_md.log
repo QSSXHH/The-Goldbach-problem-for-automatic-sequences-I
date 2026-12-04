@@ -1,0 +1,33 @@
+numA.py X=100000000 sets=MD1 MD2  (python 3.10.9)
+self check of the digit functions (brute force, 3300 points): 3300
+sieve and masks: 1.0s; odd primes < X: 5761454
+G and D* convolutions: 128.8s
+C(N), HL integral grid: 166.3s
+main terms: 197.7s
+--noRV: the weighted model MW is not computed
+Goldbach check: even N in [6, 100000000] with G(N)=0: []
+====================================================================================================
+set MD1: base 7, digit 1 missing in p and in N-p
+  marginal a=1: 789099 primes (0.13696); p=1 mod 3: 394868/2880517 = 0.13708; p=2 mod 3: 394230/2880936 = 0.13684
+  marginal b=1: 789099 primes (0.13696); p=1 mod 3: 394868/2880517 = 0.13708; p=2 mod 3: 394230/2880936 = 0.13684
+  (c,c')=(1,1): zeros 11361 {'struct': 2044, 'struct-W': 362, 'small': 8955} (max N by kind {'struct': 94158418, 'struct-W': 93917512, 'small': 94158298}); N with I*=0: 2466; max non-struct zero 94158298 (max E 15.034); unexplained 0; r>0 w/o admissible pair 60
+    bin [1000,10000): R1 0.9708(sd 0.455, agg 1.0269, disp 2.58)  R2 1.0485(sd 0.623, agg 1.0154, disp 1.19)  Rs 1.0634(sd 0.410, agg 1.0474, disp 0.64)  RM0 1.2442(sd 0.587, agg 1.3108, disp 4.44)  RM1 1.0178(sd 0.400, agg 1.0056, disp 0.62)
+    bin [10000,100000): R1 0.9554(sd 0.381, agg 0.9928, disp 7.21)  R2 1.0062(sd 0.419, agg 0.9817, disp 3.45)  Rs 1.0549(sd 0.284, agg 1.0364, disp 0.90)  RM0 1.1712(sd 0.469, agg 1.2115, disp 11.45)  RM1 1.0416(sd 0.283, agg 1.0251, disp 0.90)
+    bin [100000,1000000): R1 0.9514(sd 0.344, agg 0.9709, disp 27.93)  R2 0.9586(sd 0.236, agg 0.9530, disp 14.41)  Rs 1.0112(sd 0.138, agg 1.0067, disp 1.13)  RM0 1.1254(sd 0.408, agg 1.1445, disp 39.03)  RM1 1.0074(sd 0.138, agg 1.0036, disp 1.13)
+    bin [1000000,10000000): R1 0.9512(sd 0.332, agg 0.9688, disp 118.43)  R2 0.9434(sd 0.210, agg 0.9342, disp 57.77)  Rs 0.9961(sd 0.084, agg 0.9873, disp 2.34)  RM0 1.0960(sd 0.383, agg 1.1143, disp 151.45)  RM1 0.9950(sd 0.084, agg 0.9863, disp 2.37)
+    bin [10000000,100000001): R1 0.7736(sd 0.415, agg 0.8031, disp 979.26)  R2 0.9696(sd 0.226, agg 0.9454, disp 174.71)  Rs 1.0241(sd 0.108, agg 0.9994, disp 9.25)  RM0 0.8748(sd 0.470, agg 0.9067, disp 928.61)  RM1 1.0237(sd 0.108, agg 0.9989, disp 9.25)
+    last bin by N mod 3: R1 0.7736 0.7730 0.7743  R2 0.9695 0.9701 0.9691  Rs 1.0240 1.0249 1.0234  RM0 0.8748 0.8745 0.8751  RM1 1.0236 1.0249 1.0225  RV - - -
+set MD1 done in 231.5s
+====================================================================================================
+set MD2: base 7, digit 2 missing in p and in N-p
+  marginal a=1: 1141211 primes (0.19808); p=1 mod 3: 570719/2880517 = 0.19813; p=2 mod 3: 570491/2880936 = 0.19802
+  marginal b=1: 1141211 primes (0.19808); p=1 mod 3: 570719/2880517 = 0.19813; p=2 mod 3: 570491/2880936 = 0.19802
+  (c,c')=(1,1): zeros 6 {'struct-W': 1, 'small': 5} (max N by kind {'struct-W': 28, 'small': 1088}); N with I*=0: 16; max non-struct zero 1088 (max E 2.0); unexplained 0; r>0 w/o admissible pair 15
+    bin [1000,10000): R1 0.9067(sd 0.282, agg 0.9050, disp 1.97)  R2 1.0314(sd 0.287, agg 1.0248, disp 1.49)  Rs 1.0743(sd 0.202, agg 1.0686, disp 0.67)  RM0 1.1642(sd 0.374, agg 1.1560, disp 2.95)  RM1 1.0281(sd 0.199, agg 1.0245, disp 0.62)
+    bin [10000,100000): R1 0.9808(sd 0.283, agg 1.0050, disp 6.96)  R2 0.9656(sd 0.220, agg 0.9651, disp 4.10)  Rs 1.0186(sd 0.109, agg 1.0182, disp 0.76)  RM0 1.2027(sd 0.350, agg 1.2284, disp 12.32)  RM1 1.0055(sd 0.111, agg 1.0065, disp 0.77)
+    bin [100000,1000000): R1 0.9816(sd 0.263, agg 0.9964, disp 27.41)  R2 0.9523(sd 0.198, agg 0.9525, disp 17.08)  Rs 1.0065(sd 0.056, agg 1.0071, disp 0.84)  RM0 1.1613(sd 0.311, agg 1.1754, disp 43.28)  RM1 1.0027(sd 0.057, agg 1.0038, disp 0.86)
+    bin [1000000,10000000): R1 0.9870(sd 0.263, agg 0.9983, disp 140.91)  R2 0.9497(sd 0.193, agg 0.9485, disp 84.32)  Rs 1.0037(sd 0.032, agg 1.0030, disp 1.33)  RM0 1.1372(sd 0.303, agg 1.1476, disp 202.01)  RM1 1.0026(sd 0.032, agg 1.0020, disp 1.34)
+    bin [10000000,100000001): R1 0.9779(sd 0.262, agg 0.9799, disp 668.38)  R2 0.9436(sd 0.191, agg 0.9410, disp 399.89)  Rs 0.9969(sd 0.022, agg 0.9948, disp 3.70)  RM0 1.1047(sd 0.296, agg 1.1051, disp 850.03)  RM1 0.9965(sd 0.022, agg 0.9944, disp 3.75)
+    last bin by N mod 3: R1 0.9778 0.9774 0.9783  R2 0.9436 0.9431 0.9440  Rs 0.9969 0.9965 0.9974  RM0 1.1047 1.1047 1.1048  RM1 0.9965 0.9964 0.9965  RV - - -
+set MD2 done in 232.7s
+total time 664.0s
