@@ -2,6 +2,8 @@
 
 Zihao Shen (University of Oxford)
 
+Preprint on Zenodo, with these computations: https://doi.org/10.5281/zenodo.24819962
+
 This repository contains the paper and the computations behind its numerical appendix.
 
 - `paper/The_Goldbach_problem_for_automatic_sequences_I.pdf` is the paper.
